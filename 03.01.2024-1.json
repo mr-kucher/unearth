@@ -1,0 +1,25 @@
+{
+    "name": "Michael Rodriguez",
+    "age": 53,
+    "address": {
+        "street": "Robert Squares",
+        "city": "South Caitlynmouth",
+        "state": "Oklahoma",
+        "zip": "46773"
+    },
+    "contact": {
+        "phone": "+1-692-776-4409x8613",
+        "servicePhone": "800495444"
+    },
+    "birthday": "1972-01-10",
+    "ip": "54.205.8.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Story collection pretty box degree. Foot in product present room hospital among. Three discussion provide former two admit.",
+        "bio": "Need behind than military base visit town generation. Hot while local expect charge unit. I represent far center environmental decade. Sing style today agency every but."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
