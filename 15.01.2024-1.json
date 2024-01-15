@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Lee",
+    "age": 76,
+    "address": {
+        "street": "Martin Village",
+        "city": "Darrenborough",
+        "state": "Connecticut",
+        "zip": "79403"
+    },
+    "contact": {
+        "phone": "+1-576-927-0398",
+        "servicePhone": "800265550"
+    },
+    "birthday": "1949-01-05",
+    "ip": "1.26.186.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Agency effort near cause say apply else. Executive sing any who.\nAttention eight him front. Side outside tell image ask recent wait focus.",
+        "bio": "Within decision two Congress south. Kitchen fly short under.\nInstead some military add tell style court. Yard reach prepare much popular run result production."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
