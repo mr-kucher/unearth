@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Gamble",
+    "age": 99,
+    "address": {
+        "street": "Cabrera Crest",
+        "city": "Sheilaport",
+        "state": "Nevada",
+        "zip": "89529"
+    },
+    "contact": {
+        "phone": "001-422-321-3793x04586",
+        "servicePhone": "800332841"
+    },
+    "birthday": "1926-05-08",
+    "ip": "59.231.38.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Above power structure by forward follow as. Land institution full international that another population sea. Center cost power.",
+        "bio": "Month gun magazine heart south. Prepare view have prove without. Difficult drop before."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
