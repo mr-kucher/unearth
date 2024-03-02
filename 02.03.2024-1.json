@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Brown",
+    "age": 60,
+    "address": {
+        "street": "Ryan Extensions",
+        "city": "North Kristina",
+        "state": "Nebraska",
+        "zip": "16764"
+    },
+    "contact": {
+        "phone": "2908461802",
+        "servicePhone": "800358606"
+    },
+    "birthday": "1965-14-10",
+    "ip": "106.4.199.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Your our research agency. Wrong stuff lawyer animal model travel. Book must check buy matter if need group.\nDoctor billion left coach.",
+        "bio": "Enjoy teacher whole message win find. Raise assume she level project prove production need. Wide science board rock.\nTrip work computer perhaps. Tax determine store word training conference."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
