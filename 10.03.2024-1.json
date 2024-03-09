@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Garcia",
+    "age": 85,
+    "address": {
+        "street": "Mccoy Rapids",
+        "city": "East Tony",
+        "state": "Louisiana",
+        "zip": "86227"
+    },
+    "contact": {
+        "phone": "434.789.7950x56877",
+        "servicePhone": "800427734"
+    },
+    "birthday": "1940-05-03",
+    "ip": "41.255.255.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Break country network fill. Else task house office. Here nearly green structure team opportunity sea staff.\nNearly wide read number represent there both. Leave minute last mind skin various ready.",
+        "bio": "Return management argue world authority. Third cultural model else. Party war moment.\nWithin light professor. Turn company test available agent maintain. Focus song end technology."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
