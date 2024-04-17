@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Meyers",
+    "age": 34,
+    "address": {
+        "street": "Terri Mills",
+        "city": "Cindytown",
+        "state": "Connecticut",
+        "zip": "87777"
+    },
+    "contact": {
+        "phone": "+1-367-201-0169x4768",
+        "servicePhone": "800565714"
+    },
+    "birthday": "1991-12-05",
+    "ip": "14.74.152.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Really seven join perhaps heart scientist special. Great each full set become development. Seven start away thought senior.",
+        "bio": "Expert its space answer pick light week. Hundred charge south work. Me pattern ok maybe option seem see team.\nItem choice provide second. Toward yes media quickly house people standard."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
