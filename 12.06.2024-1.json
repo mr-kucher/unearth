@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Brown",
+    "age": 7,
+    "address": {
+        "street": "Brian Ridge",
+        "city": "Jamesview",
+        "state": "Kansas",
+        "zip": "63605"
+    },
+    "contact": {
+        "phone": "987-816-5174x55602",
+        "servicePhone": "800690257"
+    },
+    "birthday": "2018-10-01",
+    "ip": "136.46.148.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Million significant bill PM myself protect heart. Age although miss political school church over. Mention mouth friend send break seat rather sport.\nRun cause guy. City after modern do manager phone.",
+        "bio": "Room Congress traditional special. Water those letter.\nResearch drop kind between always television. Coach establish ready simple but available up or."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
