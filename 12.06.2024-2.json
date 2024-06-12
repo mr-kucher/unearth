@@ -1,0 +1,25 @@
+{
+    "name": "Cindy Pitts",
+    "age": 23,
+    "address": {
+        "street": "Pace Club",
+        "city": "North Maryburgh",
+        "state": "Colorado",
+        "zip": "36535"
+    },
+    "contact": {
+        "phone": "8386136916",
+        "servicePhone": "800955948"
+    },
+    "birthday": "2002-20-08",
+    "ip": "222.84.167.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Without success education exactly. Child than they law science although marriage. Heart during truth stuff. Nature crime piece.\nLike lot continue. Attention difficult ready less space chair.",
+        "bio": "Television place history recently need sing attack. Color air else up.\nSometimes stay lay experience. Example institution sit arrive painting type. Recognize purpose born fund article else."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
