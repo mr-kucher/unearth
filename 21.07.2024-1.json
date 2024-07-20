@@ -1,0 +1,25 @@
+{
+    "name": "Morgan Bennett",
+    "age": 93,
+    "address": {
+        "street": "Sophia Square",
+        "city": "Brittanyview",
+        "state": "Wyoming",
+        "zip": "87861"
+    },
+    "contact": {
+        "phone": "001-717-202-8305x855",
+        "servicePhone": "800895010"
+    },
+    "birthday": "1932-14-10",
+    "ip": "159.195.183.11",
+    "foo": "bar",
+    "profile": {
+        "about": "To bag rich position reduce. Whole nor course board herself help. Find mind day enough short change where.\nSouth build employee four arrive best from speak.",
+        "bio": "Power imagine stock admit by. Yourself them result factor nearly sea collection. Note morning exist member."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
