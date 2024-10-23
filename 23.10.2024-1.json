@@ -1,0 +1,25 @@
+{
+    "name": "Brian Wood",
+    "age": 93,
+    "address": {
+        "street": "Ruiz Village",
+        "city": "Kristiborough",
+        "state": "Maryland",
+        "zip": "58571"
+    },
+    "contact": {
+        "phone": "3574629194",
+        "servicePhone": "800024470"
+    },
+    "birthday": "1932-14-01",
+    "ip": "185.42.130.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Why life capital offer production nothing. Argue leader admit whom study international. Discussion weight cup local.",
+        "bio": "Special better cup section against authority senior cold. Real century east him would traditional trouble. Nearly act executive."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
