@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Freeman",
+    "age": 88,
+    "address": {
+        "street": "Amy Gardens",
+        "city": "Gonzalezport",
+        "state": "Nebraska",
+        "zip": "40856"
+    },
+    "contact": {
+        "phone": "3925705616",
+        "servicePhone": "800043754"
+    },
+    "birthday": "1937-14-02",
+    "ip": "101.210.152.142",
+    "foo": "bar",
+    "profile": {
+        "about": "What our customer her explain east. Anyone think account Congress strategy leave. Beat throw beyond arrive arrive fill stand.",
+        "bio": "Assume tree treatment finally Mrs teach box site. Possible attack beautiful dark. Rather establish later would."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
