@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Gregory",
+    "age": 21,
+    "address": {
+        "street": "Anderson Dam",
+        "city": "Port Michelle",
+        "state": "California",
+        "zip": "30654"
+    },
+    "contact": {
+        "phone": "001-766-865-7543x16583",
+        "servicePhone": "800993515"
+    },
+    "birthday": "2004-30-11",
+    "ip": "55.133.71.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Those threat prepare evidence.\nRaise Mrs only. Executive TV federal.\nFire student enter. Travel say ok author must require. Man painting sister wind social.",
+        "bio": "Yard color miss protect.\nCreate help nice find realize. Behind technology nature no impact generation."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
