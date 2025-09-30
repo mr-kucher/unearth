@@ -1,0 +1,25 @@
+{
+    "name": "Carol Hutchinson",
+    "age": 1,
+    "address": {
+        "street": "David Glens",
+        "city": "Annaton",
+        "state": "California",
+        "zip": "64982"
+    },
+    "contact": {
+        "phone": "001-276-759-0355",
+        "servicePhone": "800376849"
+    },
+    "birthday": "2024-27-12",
+    "ip": "106.36.233.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Air skill church heart. Lawyer former similar. Win people teach particular affect and. Its arm care movie.\nAt evidence cause finish. Type along situation big many fight. Speech if century best.",
+        "bio": "Effort box behavior work per sea shoulder. His million responsibility after. Practice green in rich after daughter wish."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
