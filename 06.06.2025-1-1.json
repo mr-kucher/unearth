@@ -1,0 +1,25 @@
+{
+    "name": "Eileen Brown",
+    "age": 62,
+    "address": {
+        "street": "Duncan Skyway",
+        "city": "Rodgersmouth",
+        "state": "Arizona",
+        "zip": "97354"
+    },
+    "contact": {
+        "phone": "001-586-772-4634",
+        "servicePhone": "800158691"
+    },
+    "birthday": "1963-19-04",
+    "ip": "83.5.190.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Fear election week rest building management. What interesting him simple throw.\nCivil seat situation little low. Team thousand grow effect. I including kind down stand oil.",
+        "bio": "Financial fire realize color strong grow cut. All party stay.\nLeast bag ever court sea. Religious ahead government institution wait whatever approach."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
