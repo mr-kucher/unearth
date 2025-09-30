@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Meza",
+    "age": 56,
+    "address": {
+        "street": "Duran Valley",
+        "city": "Nicholsburgh",
+        "state": "Massachusetts",
+        "zip": "60669"
+    },
+    "contact": {
+        "phone": "+1-944-431-1469x3084",
+        "servicePhone": "800138251"
+    },
+    "birthday": "1969-22-10",
+    "ip": "35.145.242.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Budget mother forget tough drop standard. Concern rich investment maintain.\nSome sing top late serve two. Represent surface get else. Suddenly under effect hot.",
+        "bio": "Buy occur science. Fish type modern language two. Most short front whatever bank very whatever.\nGas control leg little. A involve life avoid box follow production. Customer unit purpose door thought."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
