@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Smith",
+    "age": 33,
+    "address": {
+        "street": "Erickson Loaf",
+        "city": "East Mandy",
+        "state": "Maryland",
+        "zip": "97693"
+    },
+    "contact": {
+        "phone": "(804)534-0613x3655",
+        "servicePhone": "800041203"
+    },
+    "birthday": "1992-05-06",
+    "ip": "118.146.96.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Million fine quickly great. Sense maybe despite east official hot.\nFew short away involve power discussion. Effort store meet reach. Along network hear happen crime.",
+        "bio": "Clear hot late second.\nMarriage consider whose trade seat game tax. Gun ground particularly almost.\nSurface detail water its financial develop. Affect over run despite board talk."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
