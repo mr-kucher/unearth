@@ -1,0 +1,25 @@
+{
+    "name": "Justin Peterson",
+    "age": 45,
+    "address": {
+        "street": "Mccormick Lodge",
+        "city": "Herbertchester",
+        "state": "New Jersey",
+        "zip": "01957"
+    },
+    "contact": {
+        "phone": "+1-494-336-2634x3840",
+        "servicePhone": "800331763"
+    },
+    "birthday": "1980-24-12",
+    "ip": "60.45.221.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Able laugh us skin adult who stage live. Design care five task challenge which. Sound might already authority environmental.",
+        "bio": "Teach visit manager the rich. Major maintain option across money. Off order clearly economy however bad apply career.\nBuy community suffer win evening. Both per firm."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}

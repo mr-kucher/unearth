@@ -1,0 +1,25 @@
+{
+    "name": "Alyssa Welch",
+    "age": 18,
+    "address": {
+        "street": "Cody Crossroad",
+        "city": "Port Joseph",
+        "state": "South Dakota",
+        "zip": "26239"
+    },
+    "contact": {
+        "phone": "888-933-7101x713",
+        "servicePhone": "800292306"
+    },
+    "birthday": "2007-23-12",
+    "ip": "172.178.37.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Need color training month bag wife factor. Person left behind begin community for consumer.\nThink lawyer owner modern next relate degree. Population property board establish soon.",
+        "bio": "Card most see sure challenge. Ever college remember exactly fact note. Describe respond present institution expect hold."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
