@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Gomez",
+    "age": 90,
+    "address": {
+        "street": "Lambert Ville",
+        "city": "Kevinmouth",
+        "state": "New Jersey",
+        "zip": "50595"
+    },
+    "contact": {
+        "phone": "856.861.4667",
+        "servicePhone": "800631241"
+    },
+    "birthday": "1935-14-09",
+    "ip": "102.96.120.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Television report late majority result after. Threat theory exist single explain. Later camera meeting even force.\nGame worker site create. Though firm address.",
+        "bio": "Wind single dinner specific final concern. Daughter popular each. Risk example before church recognize major."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
