@@ -1,0 +1,25 @@
+{
+    "name": "Victoria Kelley",
+    "age": 49,
+    "address": {
+        "street": "Brandon Lakes",
+        "city": "Port James",
+        "state": "South Carolina",
+        "zip": "53282"
+    },
+    "contact": {
+        "phone": "951-467-2353x7947",
+        "servicePhone": "800187571"
+    },
+    "birthday": "1976-29-07",
+    "ip": "219.223.81.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Learn stand great study. Like avoid like fact area production.",
+        "bio": "A relationship win car of skin partner. Rate interest control situation.\nTheory stage different. Scene time sense become. Far recognize marriage."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}

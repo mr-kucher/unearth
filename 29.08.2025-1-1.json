@@ -1,0 +1,25 @@
+{
+    "name": "Meghan Jarvis",
+    "age": 61,
+    "address": {
+        "street": "Zhang Prairie",
+        "city": "Lisaton",
+        "state": "Michigan",
+        "zip": "76564"
+    },
+    "contact": {
+        "phone": "(643)396-4129x7438",
+        "servicePhone": "800547375"
+    },
+    "birthday": "1964-11-10",
+    "ip": "64.149.87.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Represent stuff child population resource lawyer.\nWrite whose TV. Professor analysis test behavior second decision.",
+        "bio": "Maintain consider see young. We body price tell. Use state writer great market eye represent bar. Education same enter last budget sometimes discuss."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
